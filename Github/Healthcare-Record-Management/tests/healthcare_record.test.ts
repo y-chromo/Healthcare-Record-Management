@@ -9,10 +9,10 @@ const address1 = accounts.get("wallet_1")!;
   https://docs.hiro.so/stacks/clarinet-js-sdk
 */
 
-// describe("example tests", () => {
-//   it("ensures simnet is well initialised", () => {
-//     expect(simnet.blockHeight).toBeDefined();
-//   });
+describe("example tests", () => {
+  it("ensures simnet is well initialised", () => {
+    expect(simnet.blockHeight).toBeDefined();
+  });
 
   // it("shows an example", () => {
   //   const { result } = simnet.callReadOnlyFn("counter", "get-counter", [], address1);
