@@ -1,0 +1,14 @@
+[project]
+name = "healthcare-record-management"
+authors = ["Your Name"]
+description = "Decentralized Healthcare Records on Stacks"
+telemetry = true
+cache_dir = "./.cache"
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[contracts.healthcare_record]
+path = "contracts/healthcare_record.clar"
+clarity_version = 3
+epoch = 3.0
